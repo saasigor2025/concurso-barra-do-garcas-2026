@@ -313,3 +313,12 @@ details p { padding: 0 18px 16px; }
   color: #fff;
   font-weight: 850;
 }
+
+.offer-price {
+  margin: 0 0 10px;
+  color: var(--navy);
+  font-size: 1.85rem;
+  font-weight: 850;
+  letter-spacing: -.035em;
+  line-height: 1.15;
+}
